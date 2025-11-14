@@ -1,2 +1,5 @@
-# devops_job_ready
-th prractive fro evops  to get jobs must be happend
+# devops_job_ready 
+ this is repo for devops course
+
+ # this is my first change
+  
